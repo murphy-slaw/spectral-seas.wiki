@@ -35,11 +35,11 @@ You can still trade with them normally, and increasing your reputation through t
 
 ### Nether Portals
 
-Ruined nether portals never generate on the surface. They may generate in caves. Nether portals require at least one block of crying obsidian in the frame. Crying obsidian requires netherite tools to break. Your best bet to get to the nether is to find a buried portal and repair it.
+Ruined Nether portals never generate on the surface. They may generate in caves. Nether portals require at least one block of crying obsidian in the frame. Crying obsidian requires netherite tools to break. Your best bet to get to the nether is to find a buried portal and repair it. Maps leading to buried nether portals can be found in the overworld.
 
 ### The Nether
 
-The Nether is a dark mirror of the overworld's geography. Locations in the nether map to locations in the overworld 1:1 and have similar topography. 
+The Nether is a dark mirror of the overworld's geography. Locations in the Nether map to locations in the overworld 1:1 and have similar topography. 
 
 (The nether is sort of busted in the current release but I would appreciate it if testers would at least try opening a portal and looking around.)
 
@@ -66,6 +66,7 @@ The Nether is a dark mirror of the overworld's geography. Locations in the nethe
 * Find a geode and play around with the Spectrum progression a bit.
 * Craft some different melee weapons and see how they feel.
 * Craft a musket.
+* Find and light a Nether portal.
 * Attack a pirate (pillager) structure and see how difficult it is to beat a bunch of maniacs with guns.
 * Go caving and explore the Frozen and Lost caves ([Yung's Cave Biomes](https://modrinth.com/mod/yungs-cave-biomes))
 * Go fishing.
