@@ -1,5 +1,12 @@
 # Getting Started with Spectral Seas 0.1.5-alpha
 
+## The Pitch
+Explore the boundless oceans by ship and unlock the secrets of color magic to discover the world below the bedrock!
+
+An adventure/exploration based modpack featuring Spectrum and Small Ships. Customized worldgen for a world of broad, deep oceans dotted with islands. A wide variety of wildlife on the land and in the sea. Not quite Vanilla+ but possibly Vanilla++.
+
+Also some very pesky seagulls.
+
 ## Game Mechanics
 ### Stamina
 At the bottom of the screen is a stamina bar. Sprinting, swimming and wading in water, jumping, and breaking blocks consumes stamina. Stamina gradually recovers when you are standing still. If you use up all your stamina, you will become Fatigued, which slows movement and mining speed and and gives a temporary Darkness effect until you recover your breath.
@@ -32,7 +39,7 @@ Ruined nether portals never generate on the surface. They may generate in caves.
 
 ### The Nether
 
-The nether is a dark mirror of the overworld's geography. Locations in the nether map to locations in the overworld 1:1 and have similar topography. 
+The Nether is a dark mirror of the overworld's geography. Locations in the nether map to locations in the overworld 1:1 and have similar topography. 
 
 (The nether is sort of busted in the current release but I would appreciate it if testers would at least try opening a portal and looking around.)
 
