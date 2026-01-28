@@ -42,7 +42,7 @@ The Nether is a dark mirror of the overworld's geography. Locations in the Nethe
 
 ## Keybindings:
 ### General
-* [X] Crawl
+* [\X] Crawl
 * [M] - bring up the map ([Antique Atlas 4](https://modrinth.com/mod/antique-atlas-4))
 * [G] - Toggle HUD hiding ([AutoHud](https://modrinth.com/mod/autohud))
 * [shift-H] Reveal HUD while held
